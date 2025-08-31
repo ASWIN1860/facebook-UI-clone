@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link rel="stylesheet" href="fb.css" type="text/css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <a class="logo-text" href="index.html">facebook</a>
+            </div>
+            <div class="login">
+                <form action="">
+                    <table class="login-controls">
+                        <tr>
+                            <td><label class="login-label" for="email">Email or Mobile</label></td>
+                            <td><label class="login-label" for="password">Password</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" id="email" name="email"></td>
+                            <td><input type="password" id="password" name="password"></td>
+                            <td><input class="submitbutton" type="submit" value="Login"></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><a href="#" class="forgotten-account">Forgotten account?</a></td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+        </div>
+        <div class="main-body">
+            <div class="left-section">
+                <p class="intro">Facebook helps you to connect and share with the<br> people in your life</p>
+                <img class="image" src="facebook.jpg" alt="Facebook connection illustration">
+            </div>
+            <div class="right-body">
+                <h1 class="create">Create an account</h1>
+                <h3 class="easy">It's quick and easy</h3>
+                <form class="signup-form" action="hello2.html" id="signup-form">
+                    <div class="signup-controls">
+                        <div class="signup-field name">
+                            <input name="fname" class="firstname" type="text" placeholder="First name" required>
+                            <input name="lname" class="lastname" type="text" placeholder="Last name" required>
+                        </div>
+                        <input name="emailAddress" class="email" type="email" placeholder="Mobile number or Email" required>
+                        <input class="password" type="password" placeholder="New password" required>
+                        
+                        <p>Date of birth</p>
+                        <select class="select" name="day">
+                            <option value="">Day</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                        </select>
+                        <select class="select" name="month">
+                            <option value="">Month</option>
+                            <option value="jan">Jan</option>
+                            <option value="feb">Feb</option>
+                        </select>
+                        <select class="select" name="year">
+                            <option value="">Year</option>
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                        </select>
+                        
+                        <p>Gender</p>
+                        <div>
+                            <input class="gender" type="radio" name="gender" value="Female"> Female
+                            <input class="gender" type="radio" name="gender" value="Male"> Male
+                            <input class="gender" type="radio" name="gender" value="Custom"> Custom
+                        </div>
+                        
+                        <p class="terms">
+                            By clicking Sign Up, you agree to our <u style="color: blueviolet;">Terms, Data Policy</u>, and <u style="color: blueviolet;">Cookie Policy</u>. You may receive SMS notifications from us and can opt out at any time.
+                        </p>
+                        <button class="signup" type="submit">Sign Up</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
